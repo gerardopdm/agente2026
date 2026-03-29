@@ -1,0 +1,2 @@
+# Servidor MCP Ventas — depende del SDK oficial MCP
+mcp>=1.0,<2

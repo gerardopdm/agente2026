@@ -1,0 +1,31 @@
+# Fase 1 — Fundamentos y autenticación (instalación sin MariaDB)
+# Para usar MariaDB: instalar dependencias del sistema y luego pip install -r requirements-mysql.txt
+Django>=5.0,<6
+djangorestframework>=3.14,<4
+djangorestframework-simplejwt>=5.3,<6
+django-environ>=0.11,<1
+drf-spectacular>=0.27,<1
+django-cors-headers>=4.3,<5
+# Fase 2 — Catálogo LLM (cifrado + LangChain)
+cryptography>=42,<44
+langchain-core>=0.3,<1
+langchain-openai>=0.2,<1
+langchain-anthropic>=0.2,<1
+langchain-google-genai>=2.0,<3
+langchain-groq>=0.2,<1
+langchain-ollama>=0.2,<1
+# Fase 3 — RAG y base vectorial
+chromadb>=0.4,<1
+langchain-chroma>=0.1,<1
+langchain-community>=0.3,<1
+langchain-text-splitters>=0.3,<1
+pypdf>=4.0,<6
+python-docx>=1.0,<2
+docx2txt>=0.8,<1
+# Fase 4 — Agente ReAct y herramientas
+langgraph>=1.0,<2
+# API Ventas Simuladas (api_ventas/)
+fastapi>=0.115,<1
+uvicorn[standard]>=0.32,<1
+# Fase 6 — Cliente MCP en Django (apps.mcps) y servidor mcp_ventas
+mcp>=1.0,<2

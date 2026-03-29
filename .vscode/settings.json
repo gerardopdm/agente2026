@@ -1,0 +1,24 @@
+{
+  "terminal.integrated.defaultProfile.windows": "PowerShell (agente2026)",
+  "terminal.integrated.profiles.windows": {
+    "PowerShell (agente2026)": {
+      "path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+      "args": [
+        "-NoExit",
+        "-Command",
+        "if (Test-Path \"$env:USERPROFILE\\.venvs\\agente2026\\Scripts\\Activate.ps1\") { & \"$env:USERPROFILE\\.venvs\\agente2026\\Scripts\\Activate.ps1\"; function prompt { $f = Split-Path (Get-Location).Path -Leaf; if (-not $f) { $f = (Get-Location).Path }; \"(agente2026) PS \" + $f + \"> \" } } else { Write-Host 'Crea el venv con: .\\scripts\\setup-venv-windows.ps1' -ForegroundColor Yellow }"
+      ],
+      "icon": "terminal-powershell"
+    },
+    "PowerShell": {
+      "source": "PowerShell",
+      "icon": "terminal-powershell"
+    },
+    "Command Prompt": {
+      "path": "C:\\Windows\\System32\\cmd.exe",
+      "icon": "terminal-cmd"
+    }
+  },
+  "python.defaultInterpreterPath": "${env:USERPROFILE}\\.venvs\\agente2026\\Scripts\\python.exe",
+  "python.terminal.activateEnvironment": true
+}

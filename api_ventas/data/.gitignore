@@ -1,0 +1,2 @@
+# Base de datos generada (se crea con python -m api_ventas.init_db)
+*.db

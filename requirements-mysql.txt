@@ -1,0 +1,5 @@
+# Driver MySQL/MariaDB (requiere librerías C en el sistema)
+# Linux (Debian/Ubuntu): sudo apt install default-libmysqlclient-dev build-essential
+# Linux (Fedora): sudo dnf install mysql-devel
+# macOS: brew install mysql pkg-config
+mysqlclient>=2.2,<3

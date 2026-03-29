@@ -1,0 +1,25 @@
+---
+description: Entorno Python con pyenv y venv en PowerShell (fuera de OneDrive)
+alwaysApply: true
+---
+
+# Entorno de ejecución: PowerShell, pyenv y venv
+
+- **Ejecuta los comandos en PowerShell** (no en WSL). El ambiente virtual está en `%USERPROFILE%\.venvs\agente2026`.
+- **Gestión:** pyenv para la versión de Python; `python -m venv` para el venv; el venv se crea y usa desde `$env:USERPROFILE\.venvs\agente2026`.
+
+## Cómo aplicar
+
+1. **Terminal:** Usar PowerShell de Windows. Para crear/actualizar el ambiente: `.\scripts\setup-venv-windows.ps1`. Para activar manualmente: `& "$env:USERPROFILE\.venvs\agente2026\Scripts\Activate.ps1"`.
+
+2. **Python/pip/scripts:** Con el venv activado, usar `python` y `pip` normalmente. Preferir `python -m pip` y `python -m <módulo>` cuando sea relevante (por ejemplo `python -m pytest`, `python -m uvicorn`).
+
+3. **Identificación del proyecto:** El archivo `.python-version` en la raíz contiene el **nombre del venv** (`agente2026`) para que el perfil de PowerShell (si está configurado según la skill Python Environment Manager) active automáticamente el ambiente al entrar al directorio.
+
+4. **Rutas:** El proyecto está en la ruta de Windows (por ejemplo `C:\Users\...\agente2026`). No crear `.venv` ni `venv` dentro de carpetas sincronizadas con OneDrive.
+
+## Resumen
+
+- Comandos → **PowerShell**.
+- Ambiente → **pyenv** + venv en `$env:USERPROFILE\.venvs\agente2026`.
+- Uso → activar venv y usar `python` / `python -m` según corresponda.
